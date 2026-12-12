@@ -1,0 +1,10 @@
+#game-container{
+    height: 400px;
+    width: 600px;
+    border: 2px solid red;
+}
+
+#run-btn{
+    position: absolute;
+    transition: left 0.2s linear, top 0.2s linear;
+}
